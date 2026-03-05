@@ -60,7 +60,7 @@ Quant/
 ```bash
 # 1. Clone the repo
 git clone https://github.com/Anshul3977/quant-dev-assignment.git
-cd Quant
+cd quant-dev-assignment
 
 # 2. Create a virtual environment (recommended)
 python -m venv .venv
